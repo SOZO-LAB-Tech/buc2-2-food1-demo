@@ -24,7 +24,7 @@ the script stops instead of writing a half-patched page.
 import re
 import sys
 
-SITE = "https://buc2-2-food1-demo.sozolab.tech"
+SITE = "https://demo-consumer-truth-hub.sozolab.tech"
 
 KINDS = {
     "hub": dict(

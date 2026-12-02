@@ -1,6 +1,6 @@
 # FOOD01 · BUC2.2 demo site
 
-The demo site for Nestlé Vietnam, hosted on GitHub Pages at **https://buc2-2-food1-demo.sozolab.tech**, with DNS on Cloudflare.
+The demo site for Nestlé Vietnam, hosted on GitHub Pages at **https://demo-consumer-truth-hub.sozolab.tech**, with DNS on Cloudflare.
 
 | URL | Page |
 |---|---|
@@ -40,7 +40,7 @@ tools/serve.py             local preview that behaves like GitHub Pages
 
 - **GitHub Pages:** repository `SOZO-LAB-Tech/buc2-2-food1-demo` (public), branch `main`, folder `/`. Every push to `main` republishes the site within about a minute.
 - **Custom domain:** set in **Settings › Pages** and in the `CNAME` file.
-- **DNS (Cloudflare, zone `sozolab.tech`):** record `CNAME buc2-2-food1-demo → sozo-lab-tech.github.io`, proxy status **DNS only** (grey cloud). Once GitHub shows the certificate as ready, tick **Enforce HTTPS** under Settings › Pages.
+- **DNS (Cloudflare, zone `sozolab.tech`):** record `CNAME demo-consumer-truth-hub → sozo-lab-tech.github.io`, proxy status **DNS only** (grey cloud). Once GitHub shows the certificate as ready, tick **Enforce HTTPS** under Settings › Pages.
 - **Optional:** verify `sozolab.tech` for the organization (**Org settings › Pages › Add a domain**, a TXT record). That stops other GitHub accounts from claiming subdomains of it.
 - **Privacy:** the repository and the site are public, so anyone with the link can open them. Search engines are asked not to index the site (`noindex` and `robots.txt`).
 
